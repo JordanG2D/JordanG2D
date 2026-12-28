@@ -1,32 +1,21 @@
-# Gen 2 Dynamics
+# Joshua Jordan
 
-**AI agents that do accountable work.**
+**Founder & Systems Architect at [Gen 2 Dynamics](https://github.com/Gen2Dynamics) · U.S. Army veteran · Dallas, Texas**
 
-Nexus is a control layer for AI agents that act inside real systems. A person authorizes the work, the agent executes inside that authorization, and Nexus keeps one record of the whole task: request, approval, execution, evidence and decision.
+I design distributed software, evaluate AI agents and automate deployments. I’m especially interested in what happens when a worker stops halfway through a task or the same request arrives twice.
 
-Built by Joshua Jordan, Army veteran and solo technical founder.
+[Engineering portfolio](https://github.com/JordanG2D/engineering-portfolio) · [Company website](https://gen2dynamics.com/) · [jordan@gen2dynamics.com](mailto:jordan@gen2dynamics.com)
 
-**Website:** [gen2dynamics.com](https://gen2dynamics.com) · [Nexus](https://gen2dynamics.com/nexus.html)
+## Selected work
 
-## What has been demonstrated
+- **Can a retry charge twice?** [Compare PostgreSQL and Temporal](https://github.com/JordanG2D/engineering-portfolio/blob/main/projects/durable-policy-workflow.md) under the same simulated crashes and duplicate messages. The tests check the provider’s ledger as well as the workflow’s final state.
+- **Can valid JSON hide a disagreement?** In a [16-case AI evaluation](https://github.com/JordanG2D/soc-triage-evals), both models returned valid structured output after a harness correction. Each matched 15 of 16 AI-authored reference decisions.
+- **Can we recover a failed release?** The [platform automation lab](https://github.com/JordanG2D/platform-automation-lab/blob/main/docs/qualification.md) exercised a deliberately unhealthy release and verified recovery to the known-good image on OKD.
 
-- **A governed external-tool workflow (17 Oct 2026).** On a founder-signed, one-use grant, Nexus ran two completed QuantConnect backtests inside a fixed request budget (13 of 37 provider requests used). It produced a ten-file, hash-verified evidence packet, and the record was rebuilt identically with zero provider calls. Reviewed by an independent adversarial AI reviewer, not a human audit.
-- **A live authenticated connection (1 Nov 2026).** The modular V3 rebuild accepted a real ChatGPT and Auth0 sign-in, passed its initial checks and completed an authenticated read.
-- **Internal use.** Nexus is in use inside the author's own lab, queuing, dispatching and reporting AI-assisted engineering work under written rules for scope, authority, escalation and independent review. A ChatGPT-driven loop was proven in June 2026.
+## Upstream work
 
-## What is not claimed
+Dreamshift once treated a token count of 402 in an HTTP 429 response as exhausted quota and stopped retrying. I compared the behavior before and after the fix and approved a narrower patch after review. Codex implemented and tested the change under my direction. [Dreamshift merged the fix and regression test](https://github.com/dreamshiftdev/dreamshift/pull/7825).
 
-No customers or revenue yet. The QuantConnect run was attended and says nothing about trading performance. V3 is a development deployment: running real tools through the live connection, crash and reboot recovery and key rotation are still being qualified. It is not production-ready.
+For OpenAI Codex, I reported a [Unix installer defect](https://github.com/openai/codex/issues/70494) and a [Linux workspace startup failure](https://github.com/openai/codex/issues/69241). The issue threads document the reproductions and current status.
 
-## Open source
-
-- [soc-triage-evals](https://github.com/JordanG2D/soc-triage-evals): reproducible offline Inspect AI evaluation of SOC triage on synthetic alerts, with preserved evidence from live model runs. MIT.
-- [durable-policy-workflow](https://github.com/JordanG2D/durable-policy-workflow): a TypeScript insurance workflow implemented by hand and with Temporal, with shared crash and retry tests. The AWS demo covers only the hand-built version. MIT.
-- [livekit-durable-handoff](https://github.com/JordanG2D/livekit-durable-handoff): a LiveKit and Temporal example that follows up by SMS after a session ends, with a local demo and simulated SMS gateway. MIT.
-- [g2d-discord-forge](https://github.com/JordanG2D/g2d-discord-forge): applies a Discord server template to an existing server without deleting what is already there. MIT.
-
-## Contact
-
-info@gen2dynamics.com
-
-The Nexus code is private. An evidence packet and architecture walkthrough are available on request.
+At G2D, I set the scope and acceptance tests. AI agents help implement, test and review the work. The portfolio documents my role in each internal demonstration. The examples do not represent customer or federal past performance.
